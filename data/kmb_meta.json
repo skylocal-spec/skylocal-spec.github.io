@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-23T01:37:26.275818+00:00",
+  "source_bbi_page": "https://www.kmb.hk/interchange_bbi.html",
+  "source_bbi_files": [
+    "https://www.kmb.hk/storage/BBI_routeF1.js",
+    "https://www.kmb.hk/storage/BBI_routeB1.js",
+    "https://www.kmb.hk/storage/en.BBI_routeF1.js",
+    "https://www.kmb.hk/storage/en.BBI_routeB1.js"
+  ],
+  "source_route_fares": "https://data.hkbus.app/routeFareList.min.json",
+  "bbi_stats": {
+    "routes": 742,
+    "rules": 107815,
+    "by_type_discount": 83528,
+    "by_type_free": 20364,
+    "by_type_combined_fare": 2904,
+    "by_type_fixed_fare": 989,
+    "by_type_rebate": 30
+  },
+  "route_stats": {
+    "route_numbers": 779,
+    "variants": 1588,
+    "stops": 6763
+  }
+}
